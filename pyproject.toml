@@ -1,0 +1,21 @@
+[project]
+name = "fraudlens"
+version = "1.0.0"
+description = "Thin Python server client for FraudLens API — secret key only"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["fraudlens", "antifraud", "email-reputation", "signup-fraud"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://fraudlens.io"
+Documentation = "https://fraudlens.io/docs/api/"
+Repository = "https://github.com/fraudlens-io/fraudlens-python"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fraudlens*"]
